@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
 
-const char* ssid = "ACEIoT";
-const char* password = "aceiot@2025";
+const char* ssid = "your wifi names";
+const char* password = "your password";
 
 // Your backend endpoint
 const char* serverUrl = "http://172.31.153.23:5173/api/distance";
